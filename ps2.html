@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Heading Manipulation</title>
+    <style>
+      
+
+        .main-heading {
+            padding: 20px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading"></h1>
+
+    <script>
+        const heading = document.getElementById("heading");
+        heading.textContent = "Welcome to JavaScript DOM Manipulation";
+        heading.style.color = "#2c3e50";
+        heading.style.backgroundColor ="#ecf0f1";
+        heading.style.textAlign = "center";
+        heading.classList.add("main-heading");
+        console.log("Welcome to JavaScript DOM Manipulation");
+        alert("Welcome to JavaScript DOM Manipulation");
+    </script>
+</body>
+</html>

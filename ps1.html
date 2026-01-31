@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student List - DOM Manipulation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+
+    
+        #container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            padding: 12px 15px;
+            margin: 8px 0;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student List</h1>
+    <div id="container"></div>
+
+    <script>
+        const container = document.getElementById("container");
+
+        const ul = document.createElement("ul");
+        container.appendChild(ul);
+
+        const students = [
+            { name: "Anirudh", marks: 95 },
+            { name: "varun", marks: 87 },
+            { name: "kamlesh", marks: 92 },
+        
+        ];
+
+        const colors = ["#FFE5E5", "#E5F3FF", "#E5FFE5"];
+
+        students.forEach((student, index) => {
+            const li = document.createElement("li");
+
+            li.textContent = `${student.name} – ${student.marks}`;
+
+            li.style.backgroundColor = colors[index];
+
+            ul.appendChild(li);
+        });
+    </script>
+</body>
+</html>

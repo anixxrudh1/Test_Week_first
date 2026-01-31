@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background-color: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+       
+
+    
+
+        .profile-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+        }
+
+      
+
+        .user-name {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+        }
+
+        .user-bio {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 24px;
+        }
+
+        .stats-container {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 28px;
+            gap: 15px;
+        }
+
+        .stat-item {
+            flex: 1;
+            padding: 15px;
+            background-color: #eeeff2;
+            border-radius: 12px;
+        }
+
+       
+        .stat-number {
+            font-size: 24px;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 4px;
+        }
+
+       
+
+        .stat-label {
+            font-size: 12px;
+            color: #999;
+            font-weight: 600;
+        }
+
+        
+        .action-button {
+            width: 100%;
+            padding: 14px 28px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+       
+       
+        
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <div class="profile-image-container">
+            <img src="./Pi7_Tool_passport size photo.jpg" alt="Profile Picture" class="profile-image">
+        </div>
+
+        <h1 class="user-name">Anirudh Singh Panwar</h1>
+        <p class="user-bio">Full Stack Developer Having keen interest in web technologies and software development.</p>
+
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number">10</div>
+                <div class="stat-label">Posts</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100</div>
+                <div class="stat-label">Followers</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">1000</div>
+                <div class="stat-label">Following</div>
+            </div>
+        </div>
+
+        <button class="action-button">Follow</button>
+    </div>
+</body>
+</html>
